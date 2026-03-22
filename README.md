@@ -1,16 +1,19 @@
-## Hi there 👋
+## Hi there, I'm Deniz 👋
+### Management Information Systems Senior | Piri Reis University
 
-<!--
-**Deniz-deniz/Deniz-deniz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 About Me :
+I am focused on improving myself in Business Analysis and Project Management.
+My aim is build data driven projects and turning data into meaningful insights.
 
-Here are some ideas to get you started:
+### </> Skills :
+Python | SQL | HTML5 | CSS | Java
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 📫 How to reach me :
+<p>
+  <a href="https://www.linkedin.com/in/deniz-i-602b11269/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" />
+  </a>
+</p>
+
+### Process :
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Deniz-deniz&theme=tokyonight" />
